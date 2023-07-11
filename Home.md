@@ -1,9 +1,8 @@
       ¡Hola soy Alex!
 
-<h1>Un poco de música</h1><p>Realmente disfruto <strong>tocar la
-batería</strong>. Uno de mis bateristas favoritos es Neal Peart, que toca en
-la banda <a href="https://en.wikipedia.org/wiki/Rush_%28band%29"
-title="artículo de wikipedia de">Rush</a>. mi álbum favorito de Rush
-actualmente es <a href="http://www.deezer.com/album/942295">Fotografías de las
-película</a>.</p> <img src="http://www.cygnus-
-x1.net/links/rush/images/albums/sectors/sector2-movingpictures-cover-s.jpg">
+<h1>Un poco de música</h1><p>Realmente disfruto <strong>escuchar la
+musíca electronica</strong>. Uno de mis musicos favoritos es Alan Walker, quien es DJ y compositor
+del genero electronico <a href="https://es.m.wikipedia.org/wiki/Alan_Walker"
+title="artículo de wikipedia de">Alan</a>. mi álbum favorito de Alan Walker
+actualmente es <a href="https://www.deezer.com/es/artist/4999707?deferredFl=1&utm_campaign=artist&utm_source=google&utm_medium=organic">Fotografías de los
+conciertos</a>.</p> <img src="https://www.gettyimages.es/fotos/alan-walker">
